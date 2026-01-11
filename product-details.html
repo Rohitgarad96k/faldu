@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Shelf Single - 2060 | Faldu Interior</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #004372;
+            --accent-color: #0d6efd;
+            --light-bg: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Navbar */
+        .navbar {
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #eee;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: #444;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--primary-color);
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+
+        /* Breadcrumb */
+        .breadcrumb-section {
+            background-color: #fff;
+            padding: 20px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .breadcrumb a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .breadcrumb-item.active {
+            color: #6c757d;
+        }
+
+        /* Product Image */
+        .product-image-container {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .product-image-container img {
+            max-width: 100%;
+            height: auto;
+            transition: transform 0.3s ease;
+        }
+
+        .product-image-container:hover img {
+            transform: scale(1.02);
+        }
+
+        /* Product Info */
+        .product-title {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-code {
+            font-size: 1.1rem;
+            color: #6c757d;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-list li {
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: start;
+            gap: 10px;
+        }
+
+        .feature-list i {
+            color: var(--primary-color);
+            margin-top: 4px;
+        }
+
+        /* Related Products */
+        .related-card {
+            border: none;
+            border-radius: 8px;
+            transition: transform 0.2s;
+            background: white;
+            height: 100%;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .related-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .related-img-wrap {
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .related-img-wrap img {
+            max-height: 100%;
+            max-width: 100%;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0b1116;
+            color: #aaa;
+            margin-top: 5rem;
+        }
+
+        footer h5 {
+            color: white;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        footer a {
+            color: #aaa;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm bg-white">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://faldu.in/wp-content/uploads/2022/02/logonew.png" alt="Faldu Logo" height="50">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Products
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <h6 class="dropdown-header text-primary">Drains</h6>
+                            </li>
+                            <li><a class="dropdown-item" href="drains.html">All Drains</a></li>
+                            <li><a class="dropdown-item" href="shower-drains.html">Shower Drainers</a></li>
+                            <li><a class="dropdown-item" href="floor-drains.html">Floor Drainers</a></li>
+                            <li><a class="dropdown-item" href="channel-drains.html">Channel Drainers</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li>
+                                <h6 class="dropdown-header text-primary">Other Fittings</h6>
+                            </li>
+                            <li><a class="dropdown-item" href="bath-accessories.html">Bath Accessories</a></li>
+                            <li><a class="dropdown-item" href="grab-bars.html">Grab Bars</a></li>
+                            <li><a class="dropdown-item" href="technical-profiles.html">Technical Profiles</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="catalogue.html">Catalogue</a></li>
+
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-primary text-white rounded-pill px-4" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="breadcrumb-section mt-5 pt-5">
+        <div class="container pt-3">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="bath-accessories.html">Bath Accessories</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Glass Shelf Single</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row gx-5">
+
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="product-image-container sticky-top" style="top: 100px; z-index: 1;">
+                        <img src="https://faldu.in/wp-content/uploads/2025/10/Glass-Shelf-Single-2060-CONTI-Series-–-FALDU.jpg"
+                            alt="Glass Shelf Single - Code: 2060" class="img-fluid rounded">
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <span class="badge bg-secondary mb-2">CONTI Series</span>
+                    <h1 class="product-title display-5">Glass Shelf Single</h1>
+                    <p class="product-code">Product Code: 2060</p>
+
+                    <div class="border-top border-bottom py-4 my-4">
+                        <h5 class="fw-bold mb-3">Product Description</h5>
+                        <p class="text-muted">
+                            Enhance your bathroom functionality with the premium <strong>Glass Shelf Single</strong>
+                            from the CONTI Series.
+                            Expertly crafted to combine elegance with durability, this shelf provides the perfect
+                            storage solution for toiletries
+                            while maintaining a sleek, modern aesthetic suitable for any contemporary bathroom.
+                        </p>
+
+                        <h5 class="fw-bold mt-4 mb-3">Key Features</h5>
+                        <ul class="list-unstyled feature-list text-muted">
+                            <li><i class="bi bi-shield-check"></i> <strong>Material:</strong> High Quality Stainless
+                                Steel (AISI 304 / 316)</li>
+                            <li><i class="bi bi-stars"></i> <strong>Finish:</strong> Premium Chrome Finish / Rust-Free
+                                Assurance</li>
+                            <li><i class="bi bi-hammer"></i> <strong>Durability:</strong> Corrosion resistant &
+                                long-lasting build</li>
+                            <li><i class="bi bi-box-seam"></i> <strong>Series:</strong> CONTI Series – Modern &
+                                Minimalist Design</li>
+                            <li><i class="bi bi-tools"></i> <strong>Installation:</strong> Wall-mounted with secure
+                                fittings</li>
+                        </ul>
+                    </div>
+
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="contact.html" class="btn btn-primary btn-lg rounded-pill px-5 flex-grow-1">
+                            <i class="bi bi-envelope-fill me-2"></i> Send Inquiry
+                        </a>
+                        <a href="https://wa.me/919374844899" target="_blank"
+                            class="btn btn-success btn-lg rounded-pill px-4">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                    </div>
+
+                    <div class="mt-4 p-3 bg-light rounded border">
+                        <small class="text-muted"><i class="bi bi-info-circle-fill me-2"></i>
+                            For bulk orders or dealership inquiries, please contact our sales team directly.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h3 class="fw-bold mb-4">Related Products</h3>
+            <div class="row g-4">
+
+                <div class="col-6 col-md-3">
+                    <div class="related-card">
+                        <div class="related-img-wrap">
+                            <img src="https://faldu.in/wp-content/uploads/2025/10/Napkin-Holder-With-Glass-Shelf-–-2061-CONTI-Series-–-FALDU-300x225.jpg"
+                                alt="Napkin Holder with Shelf">
+                        </div>
+                        <div class="card-body p-3 text-center">
+                            <h6 class="fw-bold mb-1 font-size-sm">Holder w/ Glass Shelf</h6>
+                            <small class="text-muted">Code: 2061</small>
+                            <a href="#" class="stretched-link"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="related-card">
+                        <div class="related-img-wrap">
+                            <img src="https://faldu.in/wp-content/uploads/2025/10/Liquid-Soap-Dispenser-S.S.-Glass-2066-CONTI-Series-–-FALDU-300x225.jpg"
+                                alt="Soap Dispenser Glass">
+                        </div>
+                        <div class="card-body p-3 text-center">
+                            <h6 class="fw-bold mb-1">Soap Dispenser (Glass)</h6>
+                            <small class="text-muted">Code: 2066</small>
+                            <a href="#" class="stretched-link"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="related-card">
+                        <div class="related-img-wrap">
+                            <img src="https://faldu.in/wp-content/uploads/2025/10/Soap-Dish-2051-CONTI-Series-FALDU-300x225.jpg"
+                                alt="Soap Dish">
+                        </div>
+                        <div class="card-body p-3 text-center">
+                            <h6 class="fw-bold mb-1">Single Soap Dish</h6>
+                            <small class="text-muted">Code: 2051</small>
+                            <a href="#" class="stretched-link"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="related-card">
+                        <div class="related-img-wrap">
+                            <img src="https://faldu.in/wp-content/uploads/2025/10/Tooth-Brush-Holder-2052-CONTI-Series-FALDU-300x225.jpg"
+                                alt="Tooth Brush Holder">
+                        </div>
+                        <div class="card-body p-3 text-center">
+                            <h6 class="fw-bold mb-1">Tooth Brush Holder</h6>
+                            <small class="text-muted">Code: 2052</small>
+                            <a href="#" class="stretched-link"></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="pt-5 pb-2">
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-white">FALDU INTERIOR PVT. LTD</h5>
+                    <p class="mb-4">Premium quality Stainless Steel Floor Drains, Shower Drains, and Bath Accessories
+                        manufacturer in India.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white fs-5"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="catalogue.html">Catalogue</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Products</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="shower-drains.html">Shower Drainers</a></li>
+                        <li><a href="#">Floor Drainers</a></li>
+                        <li><a href="technical-profiles.html">Technical Profiles</a></li>
+                        <li><a href="bath-accessories.html">Bath Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-3">
+                        <li class="d-flex gap-2">
+                            <i class="bi bi-geo-alt mt-1 text-primary"></i>
+                            <span>Survey no. 137/2, Veraval - Padavala Road, Rajkot - 360024, Gujarat, INDIA.</span>
+                        </li>
+                        <li class="d-flex gap-2">
+                            <i class="bi bi-telephone mt-1 text-primary"></i>
+                            <span>+91-93748 44899</span>
+                        </li>
+                        <li class="d-flex gap-2">
+                            <i class="bi bi-envelope mt-1 text-primary"></i>
+                            <span>info@faldu.in</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary mt-5">
+            <div class="text-center pb-3">
+                <small>&copy; 2026 Faldu Interior Pvt. Ltd. All rights reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

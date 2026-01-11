@@ -1,0 +1,176 @@
+/* --- Global Styles --- */
+:root {
+    --primary-color: #004372; /* Deep Blue */
+    --secondary-color: #006eb3;
+    --accent-color: #f8f9fa;
+    --text-dark: #333333;
+    --font-main: 'Roboto', sans-serif;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--text-dark);
+    overflow-x: hidden;
+    /* FIX: Pushes content down so the fixed Navbar doesn't cover it */
+    padding-top: 80px; 
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+/* --- Navigation --- */
+.navbar {
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+    min-height: 80px; /* Ensures navbar has height */
+}
+
+.navbar-brand img {
+    height: 50px;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--primary-color) !important;
+    padding: 10px 15px !important;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--secondary-color) !important;
+}
+
+/* Fix for Contact Button in Navbar */
+.navbar-nav .btn-primary {
+    color: #ffffff !important; /* Forces text to be white */
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    padding: 8px 25px;
+}
+
+.navbar-nav .btn-primary:hover {
+    background-color: var(--secondary-color) !important;
+}
+
+/* --- Home Hero Section --- */
+.hero-section {
+    /* FIX: Dark background color makes white text visible if image fails to load */
+    background-color: var(--primary-color);
+    background-image: linear-gradient(rgba(0, 67, 114, 0.7), rgba(0, 67, 114, 0.6)), 
+                      url('https://faldu.in/wp-content/uploads/2025/06/Home-Slider-3-Faldu-Shower-Floor-Drainers.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    /* Adjustment to sit perfectly under the fixed navbar */
+    margin-top: -20px; 
+}
+
+/* --- Page Headers (About, Contact, etc.) --- */
+.page-header {
+    /* FIX: Dark background fallback */
+    background-color: var(--primary-color);
+    background-image: linear-gradient(rgba(0, 67, 114, 0.8), rgba(0, 67, 114, 0.8)), 
+                      url('https://faldu.in/wp-content/uploads/2025/06/Home-Slider-1-Faldu-Shower-Floor-Drainers.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -20px;
+}
+
+/* --- Product Cards --- */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    background: #fff;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.card-img-wrap {
+    height: 250px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+
+.card-img-top {
+    max-height: 100%;
+    width: auto;
+    max-width: 100%;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* --- Event Cards (About Page) --- */
+.event-card img {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* --- Buttons --- */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+/* --- Mobile Fixes --- */
+@media (max-width: 991px) {
+    .navbar-nav .btn-primary {
+        display: block;
+        width: 100%;
+        margin-top: 10px;
+        text-align: center;
+    }
+    
+    /* Adjust hero height on mobile for better view */
+    .hero-section {
+        height: 60vh; 
+    }
+}
